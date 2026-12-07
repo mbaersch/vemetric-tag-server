@@ -13,6 +13,9 @@ from the server, e.g. confirmed orders, while regular tracking runs in the brows
 
 This template is not affiliated with or supported by Vemetric.
 
+![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/vemetric-tag-server) ![License](https://img.shields.io/github/license/mbaersch/vemetric-tag-server)
+
+
 ## Setup
 
 1. Import `template.tpl` in your server container under *Templates → Tag Templates → New → ⋮ → Import*.
