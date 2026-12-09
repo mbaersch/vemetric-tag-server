@@ -101,7 +101,7 @@ preview mode, prefixed with `[Vemetric tag]`.
 |---|---|
 | Reads event data | any |
 | Sends HTTP requests | `https://hub.vemetric.com/*` |
-| Reads request | `user-agent` header, remote address |
+| Reads request | Headers `user-agent`, `forwarded`, `x-forwarded-for` and the remote address, only if the event has no `user_agent` / `ip_override` |
 | Logs to console | debug mode only |
 
 ## Development
