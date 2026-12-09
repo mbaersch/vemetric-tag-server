@@ -1,5 +1,5 @@
 homepage: "https://github.com/mbaersch/vemetric-tag-server"
 documentation: "https://github.com/mbaersch/vemetric-tag-server#readme"
 versions:
-  - sha: a49c7d3517d5f26b2d5f4d23acc2067f600edd4b
+  - sha: 95b68acf8352ef9c074f29903fae9d10a6fda092
     changeNotes: Initial release.
